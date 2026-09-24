@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "com.example.w3dts-minimal-vanilla",
+  "name": "W3DTS Minimal Vanilla Extension",
+  "version": "0.1.0",
+  "entry": "./dist/index.js",
+  "contributes": {
+    "loaders": [".w3dtsmin"]
+  },
+  "description": "No-React extension example (loader + menu)",
+  "license": "MIT"
+}

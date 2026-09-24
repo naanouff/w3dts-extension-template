@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "com.example.w3dts-starter",
+  "name": "W3DTS Extension Starter",
+  "version": "0.1.0",
+  "author": { "name": "Your Name" },
+  "engines": { "w3dts": "^0.x", "editorUi": "^0.x" },
+  "entry": "./dist/index.js",
+  "contributes": {
+    "panels": ["hello"]
+  },
+  "description": "Starter extension from naanouff/w3dts-extension-template",
+  "license": "MIT"
+}

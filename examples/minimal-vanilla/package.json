@@ -1,0 +1,14 @@
+{
+  "name": "w3dts-extension-minimal-vanilla",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build && node ./scripts/copy-extension-json.mjs",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.21"
+  }
+}
