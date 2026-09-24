@@ -17,11 +17,13 @@ Contract: [EDITOR_EXTENSIONS.md](https://github.com/naanouff/w3dts/blob/develop/
 
 `react`, `react-dom`, `@naanouff/w3dts-editor-ui`, and `@naanouff/w3dts-viewer-extensions` are **externals**. The host injects an **import map** so the extension shares one React instance.
 
-Install peers from npm once published (`@naanouff/w3dts-editor-ui`, `@naanouff/w3dts-viewer-extensions`). Until then, link against a local monorepo checkout:
+Ambient TypeScript stubs live in `src/shims-w3dts.d.ts` so `pnpm build` works before peers are on npm. When published, you can add:
 
 ```bash
-pnpm add -D ../w3dts/packages/editor-ui ../w3dts/packages/viewer-extensions
+pnpm add -D @naanouff/w3dts-editor-ui @naanouff/w3dts-viewer-extensions
 ```
+
+Or link a local monorepo checkout of those packages.
 
 ## Layout
 
